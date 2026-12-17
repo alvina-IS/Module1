@@ -10,6 +10,17 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+```
+# input() already returns a string
+men_stepped_on_the_moon = input()
+
+print(men_stepped_on_the_moon)
+```
+
 ## Output
 
+<img width="235" height="112" alt="image" src="https://github.com/user-attachments/assets/056462b1-c664-4be6-bf82-c07e5de5521a" />
+
+
 ## Result
+Thus, the Python program to read a string from the user and print it was written, executed, and verified successfully.
